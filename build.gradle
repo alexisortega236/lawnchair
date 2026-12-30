@@ -231,7 +231,7 @@ android {
 
         debug {
             applicationIdSuffix = ".debug"
-            resValue("string", "derived_app_name", "Lawnchair (Debug)")
+            resValue("string", "derived_app_name", "Alex Launcher")
 
             manifestPlaceholders.quickstepMinSdk = "0"
             manifestPlaceholders.quickstepMaxSdk = "100000"
@@ -240,7 +240,7 @@ android {
         }
 
         release {
-            resValue("string", "derived_app_name", "Lawnchair")
+            resValue("string", "derived_app_name", "Alex Launcher")
             minifyEnabled = true
             shrinkResources = true
             pseudoLocalesEnabled = false
@@ -271,7 +271,7 @@ android {
         }
 
         github {
-            applicationId = 'app.lawnchair'
+            applicationId = 'com.alexlauncher'
             dimension = "channel"
         }
 
@@ -353,7 +353,7 @@ androidComponents {
     onVariants(selector().all()) { variant ->
         def channel = variant.productFlavors.last().second
         variant.outputs.forEach { output ->
-            output.outputFileName.set("Lawnchair.${output.versionName.get()}.$channel.${variant.buildType}.apk")
+            output.outputFileName.set("AlexLauncher.${output.versionName.get()}.$channel.${variant.buildType}.apk")
         }
 
         // Lawnchair-TODO: A better way to sync proto file to the IDE preventing missing or outdated result. Please remove if this is the best solution we have right now
